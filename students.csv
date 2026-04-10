@@ -1,0 +1,11 @@
+name,age,city,score,grade,passed
+Alice Johnson,21,Mumbai,91,A,true
+Bob Smith,23,Delhi,74,B,true
+Carol White,20,Bangalore,88,A,true
+David Lee,22,Chennai,55,C,true
+Eva Martinez,24,Hyderabad,43,D,false
+Frank Brown,21,Pune,67,B,true
+Grace Kim,23,Kolkata,39,F,false
+Henry Wilson,20,Jaipur,82,A,true
+Isla Thomas,22,Ahmedabad,71,B,true
+Jack Davis,25,Surat,60,C,true
